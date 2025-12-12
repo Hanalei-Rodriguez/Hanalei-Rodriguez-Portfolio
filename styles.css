@@ -1,0 +1,123 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.nav-custom {
+    background: #6ea8d9;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+.nav-link {
+    color: #ffffff;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #ffffff ;
+}
+
+.title {
+    height: 90vh;
+    background: url('Background.png') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.title h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.title .lead {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+.title-btn {
+    background-color: #4d89c3;
+    border: none;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.section-text {
+    max-width: 850px;
+    margin: auto;
+    font-size: 1.15rem;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.section-bg {
+    background: #f0f7ff;
+}
+
+.skill-box {
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.coursework-box {
+    margin-top: 50px;
+}
+
+.subsection-title {
+    font-size: 1.7rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.course-list li {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.placeholder-img {
+    max-width: 85%;
+    border-radius: 12px;
+}
+
+.project-img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+
+.project-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin: center;
+    text-align: center;
+}
+
+
+.footer {
+    padding: 20px;
+    background: #6ea8d9;
+    color: white;
+}
